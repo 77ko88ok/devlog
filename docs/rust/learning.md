@@ -35,6 +35,7 @@ rustflags = ["-Z", "threads=8"]
 
 - [cranelift](https://github.com/rust-lang/rustc_codegen_cranelift)
 - -> rust-glancerが動かなかった -> craneliftをインストールしていなかったのが原因で、インストールしたら動いた！
+- releaseではLLVMに戻したほうが最適化がよいかも？
 ```rust
 rustup component add rustc-codegen-cranelift-preview --toolchain nightly
 ```
