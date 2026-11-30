@@ -6,6 +6,20 @@
 - Rustにおける . は　メソッドの参照か呼び出し [Methods](https://doc.rust-lang.org/book/ch05-03-method-syntax.html)
 - ?演算子は、エラーハンドリング。resultを返す関数でOkなら値を大入試、Errならその場で値を返す
 
+### コンパイル最適化
+- [How to decrease your Rust compile times by 50%](https://www.youtube.com/watch?v=vFp4IbC2aZ0)
+- Cargo.toml
+```toml
+[profile.dev]
+debug = "line-tables=only"
+```
+- .cargo/config.toml
+```
+[build]
+rustflags = ["-Z", "threads=8"]
+```
+- 
+
 ### modとuse　[The book モジュールを定義して、スコープとプライバシーを制御する](https://doc.rust-jp.rs/book-ja/ch07-02-defining-modules-to-control-scope-and-privacy.html)
 - modはモジュールを登録する。登録したモジュール内のコードを使用可能にする（コンパイラが読み取れるようにする）
 - 階層が深い場合には、ディレクトリ名と同名の.rsが必要で、その.rsに下層のモジュールを(pub) modで登録する (よく読むと、the bookにそうでないとは書かれていない)
