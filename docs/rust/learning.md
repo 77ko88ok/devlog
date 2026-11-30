@@ -34,6 +34,7 @@ rustflags = ["-Z", "threads=8"]
 ```
 
 - cranelift
+- -> rust-glancerが動かなかった
 
 ```rust
 // .cargo/config.toml
