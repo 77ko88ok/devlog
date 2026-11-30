@@ -33,10 +33,13 @@ channel = "nightly"
 rustflags = ["-Z", "threads=8"]
 ```
 
-- cranelift
-- -> rust-glancerが動かなかった
-
+- [cranelift](https://github.com/rust-lang/rustc_codegen_cranelift)
+- -> rust-glancerが動かなかった -> craneliftをインストールしていなかった
 ```rust
+rustup component add rustc-codegen-cranelift-preview --toolchain nightly
+```
+```rust
+
 // .cargo/config.toml
 
 [unstable]
