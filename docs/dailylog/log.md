@@ -1,5 +1,9 @@
 # Daily Log
 
+### 2026.11.30
+- Bevy公式例のcustom render phaseの写経
+- いくつRustの記法やcargo管理、rust-toolchainの理解を深めた
+
 ### 2026.11.27
 - Bevyのレンダリングパイプラインについて理解を深めた
 
