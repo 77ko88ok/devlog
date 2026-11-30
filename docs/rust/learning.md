@@ -9,22 +9,22 @@
 ### コンパイル最適化
 - [How to decrease your Rust compile times by 50%](https://www.youtube.com/watch?v=vFp4IbC2aZ0)
 - debugをline-tables-onlyにする
-```toml:project/Cargo.toml
+```rust:project/Cargo.toml
 [profile.dev]
 debug = "line-tables=only"
 ```
 - コンパイルのマルチスレッド化
 - nightlyが必要。rust-toolchain.tomlをプロジェクトディレクトリに作成してtoolchainでchannelをnightlyにする
-```toml:procject/rust-toolchain.toml
+```rust:procject/rust-toolchain.toml
 [toolchain]
 channel = "nightly"
 ```
-```toml:.cargo/config.toml
+```rust:.cargo/config.toml
 [build]
 rustflags = ["-Z", "threads=8"]
 ```
 - cranelift
-```toml
+```rust:.cargo/config.toml
 [unstable]
 codegen-backend = true
 
