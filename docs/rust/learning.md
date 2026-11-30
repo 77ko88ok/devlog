@@ -14,11 +14,18 @@
 debug = "line-tables=only"
 ```
 - .cargo/config.toml
-```
+```toml
 [build]
 rustflags = ["-Z", "threads=8"]
 ```
-- 
+- cranelift
+```toml
+[unstable]
+codegen-backend = true
+
+[profile.dev]
+codegen-backend = "cranelift"
+```
 
 ### modとuse　[The book モジュールを定義して、スコープとプライバシーを制御する](https://doc.rust-jp.rs/book-ja/ch07-02-defining-modules-to-control-scope-and-privacy.html)
 - modはモジュールを登録する。登録したモジュール内のコードを使用可能にする（コンパイラが読み取れるようにする）
