@@ -10,4 +10,5 @@
 - エンティティは、DrawFunctionsのGPUコマンドで描画される
 - DrawFuncionsはDrawCommands（Bevy組み込みのSetStandardMaterialBindGroup、DrawMesh、SetItemPipelineなど）で構成される
 - Render Graph Nodeは、各RenderPhaseのエンティティを繰り返し、DrawFunctionsを実行することで、特定のビューのRenderPhaseをGPUコマンドに変換する ??
-- 
+- bevy_core_pipelineが実装された
+- Materials トレイトとMaterialPluginの実装
