@@ -12,3 +12,5 @@
 - Render Graph Nodeは、各RenderPhaseのエンティティを繰り返し、DrawFunctionsを実行することで、特定のビューのRenderPhaseをGPUコマンドに変換する ??
 - bevy_core_pipelineが実装された
 - Materials トレイトとMaterialPluginの実装
+- SpecializedMaterialは、カスタムエンティティキーを用いた特殊なカスタムシェーダーとパイプラインを可能にする
+- 
