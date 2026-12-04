@@ -27,5 +27,9 @@
 - https://github.com/bones-ai/rust-procedural-world
 - https://github.com/manankarnik/bevy_generative
 
+### bevyに限らないプロシージャ生成
+- Diamond-Square, Fault Formation, Hill Algorithm, Particle Deposition [Random Lines, Circles and Falling Sand: 4 Ways to Build Terrain](https://www.youtube.com/watch?v=LA3539Y50Qo)
+
 ## 公式サイトの例
-= https://bevy.dokyumento.jp/assets/#apps
+- https://bevy.dokyumento.jp/assets/#apps
+    - -> bevy.dokyumento.jpはbevy0.16から更新されていない
