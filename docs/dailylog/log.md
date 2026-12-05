@@ -1,5 +1,11 @@
 # Daily Log
 
+### 2026.12.5
+- custom render phaseをもとにbevyのレンダリングパイプラインの理解を深めた
+
+### 2026.12.4
+- custom render phaseを別のリポジトリにコピーし、あわせてCargo workspaceの取り扱いを学んだ
+
 ### 2026.12.3
 - Bevy公式例のcustom render phaseの写経が完了した
 - craneliftとbevyのdynamic linkingが併用できないが、できる方法があるらしいけれど難しい
