@@ -28,6 +28,7 @@ channel = "nightly"
 ```
 ```rust
 // .cargo/config.toml
+// or project/.cargo/config.toml
 
 [build]
 rustflags = ["-Z", "threads=8"]
