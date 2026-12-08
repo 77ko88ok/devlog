@@ -1,5 +1,11 @@
 # Daily Log
 
+### 2026.12.8
+- Rustのゴールデンルールを学ぶ
+
+### 2026.12.6
+- custom render phase/ specialized mesh pipeline/ custom phase itemのサンプルコードと目的の違いを学んだ
+
 ### 2026.12.5
 - custom render phaseをもとにbevyのレンダリングパイプラインの理解を深めた
 
