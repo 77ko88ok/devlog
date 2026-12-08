@@ -1,5 +1,8 @@
 # Rustを学ぶ
 
+### trait
+- [Rustのtraitを完全に理解したので、ダンボを飛ばしてみた](https://qiita.com/doraneko94/items/b5fd083636590297cdd0)
+
 ### 細かい記法の話
 - Rustにおける :: は パス　[Paths](https://doc.rust-lang.org/reference/paths.html)
 - パスは、アイテム・値・タイプ・マクロ・属性の参照に用いる
