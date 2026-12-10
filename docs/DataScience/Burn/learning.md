@@ -5,6 +5,9 @@
 - [Github公式repo](https://github.com/Tracel-AI/burn)
 - [The_Burn_Book](https://burn.dev/books/burn/) 
 
+## Colab / Kaggle notebook
+- [colab-rust](https://github.com/xavierforge/colab-rust)
+
 ## 前処理
 ### 画像データ
 - Image crate
