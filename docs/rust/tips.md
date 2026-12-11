@@ -42,3 +42,7 @@ define_struct!(Bar);
   use Bevy::prelude::*;
   ```
   の*は、[glob演算子](https://doc.rust-jp.rs/book-ja/ch07-04-bringing-paths-into-scope-with-the-use-keyword.html#glob%E6%BC%94%E7%AE%97%E5%AD%90)
+
+### Cargo dependencies
+- dev-dependencies, build-dependenciesがあって、設定してみたが、うまく動かなかった
+- 
