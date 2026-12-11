@@ -55,3 +55,7 @@
 - craneliftとbevyのdynamic linkingが併用できないようだ
 - 併用できる方法があるようだが難しそう[Bevy dynamic-linking makes the program crash
 ](https://github.com/rust-lang/rustc_codegen_cranelift/issues/1530#issuecomment-2758876329)
+
+### bevy cli
+- bevyのりんたー
+- [bevy cli](https://github.com/TheBevyFlock/bevy_cli)
