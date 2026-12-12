@@ -9,4 +9,5 @@
     - ちょっとわかった気がするが 
     - [custom_draw_system](../Bevy/bevy-custom-render-phase-practice/custom_render_phase/custom_draw_system_annotated.md)
     - [descriptor](../Bevy/bevy-custom-render-phase-practice/custom_render_phase/descriptor_annotated.md)
+    - [extract-camera-phases](../Bevy/bevy-custom-render-phase-practice/custom_render_phase/extract_camera_phases_annotated.md)
 
