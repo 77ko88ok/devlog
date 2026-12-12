@@ -2,4 +2,4 @@
 
 ### Bevy
 - [bevy-custom-render-phase-practice](bevy-custom-render-phase-practice.md)
-- [bevy-custom-phase-item-practice](bevy-custom-phase-item-pratice.md)
+- [bevy-custom-phase-item-practice](bevy-custom-phase-item-practice.md)
