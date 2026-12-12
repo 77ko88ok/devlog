@@ -3,8 +3,8 @@
 （『1973年のピンボール』村上春樹）
 
 ## Daily Log　
-[デイリーログのページ](dailylog/README.md)
-[実験・写経の一覧](experiments/README.md)
+- [デイリーログのページ](dailylog/README.md)
+- [実験・写経の一覧](experiments/README.md)
 
 ## ゲーム開発関連の進捗
 ### シェーダーの勉強

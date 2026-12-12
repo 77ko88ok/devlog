@@ -45,4 +45,4 @@
 #  実験・写経・学習記録
 - [練習！練習！練習！](experiments/README.md)
     - [bevy-custom-render-phase](experiments/bevy-custom-render-phase-practice.md)
-    - [bevy-custom-phase=item](experioments/bevyu-custom-phase-item-practice.md)
+    - [bevy-custom-phase-item](experioments/bevy-custom-phase-item-practice.md)
