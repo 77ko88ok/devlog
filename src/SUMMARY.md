@@ -6,7 +6,7 @@
 ---
 
 #  ゲーム開発関連
-- [ゲーム開発関連の進捗](games/README.md)
+- [ゲーム開発関連の進捗](games/index.md)
     - [シェーダーの勉強の進捗](games/shaders/learning.md)
     - [シェーダーの写経あるいは実験](games/shaders/trial.md)
     - [ワールド生成の勉強の進捗](games/worlds/learning.md)
@@ -17,12 +17,12 @@
 ---
 
 #  Rustでの他の開発関連
-- [Rustの勉強](Rust/README.md)
+- [Rustの勉強](Rust/index.md)
     - [Rustの勉強の進捗](Rust/learning.md)
     - [Rustを使用する際のtips](Rust/tips.md)
     - [AI policy](Rust/AI_policy.md)
 
-- [データサイエンスの勉強](DataScience/README.md)
+- [データサイエンスの勉強](DataScience/index.md)
     - [データサイエンスに関するcrates](DataScience/crates.md)
     - [Burnの勉強の進捗](DataScience/Burn/learning.md)
     - [Rustでのデータサイエンス実験の進捗](DataScience/trials.md)
@@ -36,13 +36,13 @@
 ---
 
 #  日々の歩み
-- [dailylog](dailylog/README.md)
+- [dailylog](dailylog/index.md)
     - [2026.12](dailylog/2026.12.md)
     - [2026.11](dailylog/2026.11.md)
 
 ---
 
 #  実験・写経・学習記録
-- [練習！練習！練習！](experiments/README.md)
+- [練習！練習！練習！](experiments/index.md)
     - [bevy-custom-render-phase](experiments/bevy-custom-render-phase-practice.md)
     - [bevy-custom-phase-item](experiments/bevy-custom-phase-item-practice.md)
