@@ -1,9 +1,10 @@
 [book]
-title = "Think Honestly, Develop Gently"
+title = "my devlog: Think Honestly, Develop Gently"
 authors = ["77ko88ok"]
 language = "ja"
 
 [output.html]
-theme = "my-theme"
-additional-css = ["code-wrap.css"]
-additional-js = ["code-wrap.js"]
+theme = "theme"
+additional-css = ["theme/code-wrap.css"]
+additional-js = ["theme/code-wrap.js"]
+no-section-label = true

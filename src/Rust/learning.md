@@ -80,3 +80,4 @@ codegen-backend = "cranelift"
 - [mdBook](https://rust-lang.github.io/mdBook/index.html)
 - インストールとgithub actionsでgithub pagesにデプロイできる
 - SUMMARYにすべてのリンクを書かないと、下階層のページがリンクされない
+- コードブロックの折り返しcss/jsを使ってコードとコメントを読みやすくした。参考にした、というかコピーアンドペーストさせていただた記事[コードブロックに折り返しボタンを実装する](https://mizunosame.blogspot.com/2024/11/code-block-text-wrapping-button.html)
