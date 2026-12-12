@@ -1,3 +1,4 @@
+'''rust
 use bevy_custom_render_phase_practice::*;
 
 use crate::custom_render_phase::SHADER_ASSET_PATH;
@@ -244,3 +245,5 @@ impl SpecializedMeshPipeline for StencilPipeline {
 // 3. 元の `descriptor.rs` はディスク上に残しておき、参照用として比較に使ってください。
 //
 // ============================================================================
+
+'''
