@@ -7,3 +7,6 @@
     - 実に面白い。さっぱりわからない。 
 - [bevy-custom-render-phase-practice](https://github.com/77ko88ok/bevy-custom-render-phase-practice)
     - ちょっとわかった気がするが 
+    - [custom_draw_system](../bevy-custom-render-phase-practice/custom_render_phase/custom_draw_system_annotated.md)
+    - [descriptor](../bevy-custom-render-phase-practice/custom_render_phase/descriptor_annotated.md)
+
