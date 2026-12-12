@@ -1,3 +1,5 @@
+```rust
+
 use bevy_custom_render_phase_practice::*;
 
 use super::phase_item_annotated::Stencil3d;
@@ -133,3 +135,4 @@ pub fn extract_camera_phases(
 // 3. 元の `extract_camera_phases.rs` はディスク上に残しておき、参照用として比較に使ってください。
 //
 // ============================================================================
+```
