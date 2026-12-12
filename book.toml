@@ -2,3 +2,8 @@
 title = "Think Honestly, Develop Gently"
 authors = ["77ko88ok"]
 language = "ja"
+
+[output.html]
+theme = "my-theme"
+additional-css = ["code-wrap.css"]
+additional-js = ["code-wrap.js"]

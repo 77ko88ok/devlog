@@ -1,0 +1,50 @@
+pre{
+  position: relative;
+  margin: 24px 0;
+  padding: 0;
+  line-height: 1;
+  font-size: 14px;
+  background: #eee;
+  color: #333;
+  word-break: break-all;
+}
+pre.wrap{
+  white-space: pre-wrap;
+}
+pre code{
+  display: block;
+  margin: 0;
+  padding: 32px 16px 16px;
+  line-height: 1.4;
+  overflow: auto;
+}
+.wrap-button{
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  appearance: none;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  margin: 0 auto;
+  padding: 0 16px;
+  height: 24px;
+  border: none;
+  border-radius: 0;
+  line-height: 1;
+  font-weight: bold;
+  background: #666;
+  color: #fff;
+  cursor: pointer;
+}
+.wrap-button:hover{
+  background: #999;
+}
+pre:not(.wrap) .wrap-button::after{
+  content: 'オフ';
+}
+pre.wrap .wrap-button::after{
+  content: 'オン';
+}
