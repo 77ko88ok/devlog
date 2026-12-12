@@ -1,3 +1,5 @@
+```rust
+
 use bevy_custom_render_phase_practice::*;
 
 use super::descriptor_annotated::StencilPipeline;
@@ -282,3 +284,5 @@ impl GetFullBatchData for StencilPipeline {
 // 2. 元の `getbatch.rs` はディスク上に残しておき、参照用として比較に使ってください。
 //
 // ============================================================================
+
+```
