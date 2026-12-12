@@ -1,4 +1,4 @@
-'''rust
+```rust
 use bevy_custom_render_phase_practice::*;
 
 use crate::custom_render_phase::SHADER_ASSET_PATH;
@@ -246,4 +246,4 @@ impl SpecializedMeshPipeline for StencilPipeline {
 //
 // ============================================================================
 
-'''
+```
