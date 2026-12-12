@@ -1,3 +1,5 @@
+```rust
+
 use bevy_custom_render_phase_practice::*;
 
 use crate::custom_render_phase::DrawStencil;
@@ -314,3 +316,5 @@ pub fn queue_custom_meshes(
 // 3. 元の `queue_custom_meshes.rs` はディスク上に残しておき、参照用として比較に使ってください.
 //
 // ============================================================================
+
+```
