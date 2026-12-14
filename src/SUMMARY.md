@@ -46,3 +46,4 @@
 - [練習！練習！練習！](experiments/index.md)
     - [bevy-custom-render-phase](experiments/bevy-custom-render-phase-practice.md)
     - [bevy-custom-phase-item](experiments/bevy-custom-phase-item-practice.md)
+    - [公式レンダリング3gの違い](experiments/differenciation.md)
