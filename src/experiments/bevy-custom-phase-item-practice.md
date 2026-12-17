@@ -863,7 +863,7 @@ impl Specializer<RenderPipeline> for CustomPhaseSpecializer {
 ```
 
 ## wesl
-```wesl
+```rust
 //! `custom_phase_item_annotated.wesl`
 //!
 //! `custom_phase_item.rs` 用のWESL (WGSL) シェーダー。
