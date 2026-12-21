@@ -46,3 +46,7 @@ define_struct!(Bar);
 ### Cargo dependencies
 - dev-dependencies, build-dependenciesがあって、設定してみたが、うまく動かなかった
 - 
+
+### 返り値を明示
+- デバッグを兼ねて返り値を指定しておく
+- -> Selfとするかどうかで、最後の式にセミコロンで出力なしにするかそうでないかがわかれる
