@@ -1,5 +1,9 @@
 # Bevyのレンダリング技術の変遷と学び
 
+### Bevy Github discussionsでのまとめ
+- [A walkthrough of bevy's rendering](https://github.com/bevyengine/bevy/discussions/9897)
+- 
+
 ### Bevy 0.6 リリースノート
 - シーンはレンダリングワールドのビューから生成される
 - ビューエンティティは、ビューデータとビューロジックをもつエンティティ
