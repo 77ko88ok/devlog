@@ -7,3 +7,4 @@
 - [bevy-custom-phase-item-practice](bevy-custom-phase-item-practice.md)
 - [bevy-specialized-mesh-pipeline-practice](bevy-specialized-mesh-pipeline-practice.md)
 - [rendering公式3つの例の違い](differenciation.md)
+- [bevy-depth-texture-practice](bevy-depth-texture-practice.md)

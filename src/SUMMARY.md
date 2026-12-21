@@ -48,3 +48,4 @@
     - [bevy-custom-phase-item](experiments/bevy-custom-phase-item-practice.md)
     - [bevy-specialized-mesh-pipeline](experiments/bevy-specialized-mesh-pipeline-practice.md)
     - [公式レンダリング3つの違い](experiments/differenciation.md)
+    - [bevy-depth-texture](experiments/bevy-depth-texture-practice.md)
