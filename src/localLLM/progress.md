@@ -52,7 +52,12 @@
 - 通常の画像生成モデルはオープンモデルでも商用利用が限定されるライセンスが多いので、その都度確認が必要。
 
 ### Sounds
-- 調べ中
+- [audio-studio-mcp](https://github.com/kanaworksai-hue/audio-studio-mcp/blob/main/README.ja.md)がよさそう
+- [opencode-audio](https://www.opendock.net/ja/plugins/opencode-audio) SUNOらしい
+- できれば楽譜から生成したい
+    - 1のほうが構築工程としては楽で、楽譜に直接書き込んで変更できるのが魅力的。MuseScoreのほうが音質がよさそうなので、悩ましい。1で編集して2で（あるいはMuseScoreだけで）出力するのが良いかもしれない。
+    1. [Ossia](https://github.com/micooz/ossia)
+    2. [MuseScore](https://musescore.org/ja) + [mcp-score](https://github.com/tskovlund/mcp-score)
 
 ### ゲーム開発AI
 - AI GAME DEVではOpenCodeにつなぐ方法がまだわからない。
