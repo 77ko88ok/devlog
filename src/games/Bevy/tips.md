@@ -61,10 +61,11 @@
 - [bevy cli](https://github.com/TheBevyFlock/bevy_cli)
 - エラーが起こりやすくて使わなくなった
 
-### 便利拡張機能
+### vscode 便利拡張機能
 - bevy-inspector-egui
     - 下のVSCode拡張機能を使うと不要になりそう 
 - bevy-lens
 - bevy-inspector
 - bevy-diagnostics-explorer
+- bevy scene notation (BSN)拡張機能
 - 検討中：アプリウィンドウをvscodeのタブで開く
