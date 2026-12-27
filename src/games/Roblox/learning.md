@@ -2,9 +2,14 @@
 
 ## TODO
 - 開発環境の構築
+    - AIエージェントを使う方法として二つ
+    - １つは、Roblox StudioのAIエージェント機能にOpenCodeを加え、Roblox Studioで作業する
+    - もう一つは、Roblox StudioのMCPサーバーを立ち上げて、それをOpenCodeで呼び出してOpenCode(VSCode)で作業する
+    - おそらく、前者のほうがモデリングを含めて作業しやすそうな印象であり、そちらを試してみる
 
 ## PROGRESS
 ### Roblox Studio
+- OpenCodeとの連携
 ほぼ3D構築ツールか
 
 ### Luau
