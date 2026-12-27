@@ -59,3 +59,12 @@
 ### bevy cli
 - bevyのりんたー
 - [bevy cli](https://github.com/TheBevyFlock/bevy_cli)
+- エラーが起こりやすくて使わなくなった
+
+### 便利拡張機能
+- bevy-inspector-egui
+    - 下のVSCode拡張機能を使うと不要になりそう 
+- bevy-lens
+- bevy-inspector
+- bevy-diagnostics-explorer
+- 検討中：アプリウィンドウをvscodeのタブで開く
