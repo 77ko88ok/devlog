@@ -67,5 +67,8 @@
 - bevy-lens
 - bevy-inspector
 - bevy-diagnostics-explorer
+    - 入れてセットアップしたが、動作しなかった。3年ほどメンテナンスされていないようなので、断念した。
+    - 概要欄からみる機能は便利そうなので、まねて実装してもよいかもしれない
+    - そもそもbevyにdiagnosticがあるので、それを活用すればよい？
 - bevy scene notation (BSN)拡張機能
 - 検討中：アプリウィンドウをvscodeのタブで開く
