@@ -14,9 +14,9 @@
 - [ ] Roblox Studioでプロトタイプ作成
 - [ ] Blenderのセットアップ
 - [ ] SolidCraftのセットアップ
-- [ ] Bevy Inspector, Bevy Lens, Bevy Editor
-
+- [ ] bevy-eguiとcraneliftの共存
+- [ ] vscodeタブでbevy app (run .exe)を開く方法を探る
 
 ## completed
 - [x] depth to texture 見直し
-
+- [x] Bevy Inspector, Bevy Lens, Bevy Editor
