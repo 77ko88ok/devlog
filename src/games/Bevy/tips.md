@@ -52,9 +52,13 @@
 - [Nintendo Switch 対応crate](https://docs.rs/switchbrew_bevy/latest/switchbrew_bevy/)
 
 ### コンパイル高速化
-- craneliftとbevyのdynamic linkingが併用できないようだ
-- 併用できる方法があるようだが難しそう[Bevy dynamic-linking makes the program crash
-](https://github.com/rust-lang/rustc_codegen_cranelift/issues/1530#issuecomment-2758876329)
+- 最適化をオフにする
+    - 実際の動作確認の際には最適化を上げる 
+- debug table only
+- cranlift
+    - craneliftとbevyのdynamic linkingが併用できないようだ
+    - 併用できる方法があるようだが難しそう[Bevy dynamic-linking makes the program crash](https://github.com/rust-lang/rustc_codegen_cranelift/issues/1530#issuecomment-2758876329)
+    - craneliftとbevy_eguiあるいはbevy_inspector_eguiが共存できない
 
 ### bevy cli
 - bevyのりんたー
