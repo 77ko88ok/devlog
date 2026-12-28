@@ -63,8 +63,10 @@
 
 ### vscode 便利拡張機能
 - bevy-inspector-egui
-    - 下のVSCode拡張機能を使うと不要になりそう 
+    - 下のVSCode拡張機能を使うと不要になりそう
+    - と思っていたが、実際に使ってみたら、そうでもなかった
 - bevy-lens
+    -  
 - bevy-inspector
 - bevy-diagnostics-explorer
     - 入れてセットアップしたが、動作しなかった。3年ほどメンテナンスされていないようなので、断念した。
