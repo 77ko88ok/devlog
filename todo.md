@@ -1,7 +1,6 @@
 # todo 
 
 ## in progress
-- [ ] compute mesh 写経
 - [ ] depth to texture gpu実装を試す
 - [ ] specialized mesh pipeline 解説と整合性チェック
 - [ ] specialized mesh pipeline 公式例のリンクと写経repoのリンク
@@ -14,9 +13,10 @@
 - [ ] Roblox Studioでプロトタイプ作成
 - [ ] Blenderのセットアップ
 - [ ] SolidCraftのセットアップ
-- [ ] bevy-eguiとcraneliftの共存
 - [ ] vscodeタブでbevy app (run .exe)を開く方法を探る
 
 ## completed
 - [x] depth to texture 見直し
 - [x] Bevy Inspector, Bevy Lens, Bevy Editor
+- [x] compute mesh 写経
+- [x] bevy-eguiとcraneliftの共存
