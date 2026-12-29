@@ -88,4 +88,8 @@
 - bevy scene notation (BSN)拡張機能
     - まだBSNを使っていないので評価できず 
 - 検討中：アプリウィンドウをvscodeのタブで開く
-    - 別枠で検討 
+    - 別枠で検討
+
+### トレース
+- [Bevy公式トレーシング](https://github.com/bevyengine/bevy/blob/main/docs/profiling.md)
+- [Bevy公式レンダリング診断プラグイン](https://docs.rs/bevy/latest/bevy/render/diagnostic/struct.RenderDiagnosticsPlugin.html)
