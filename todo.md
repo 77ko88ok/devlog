@@ -2,6 +2,8 @@
 
 ## in progress
 - [ ] depth to texture gpu実装を試す
+- [ ] Tracyを組み込む
+- [ ] 依存クレートはllvm、自分のクレートはcranelift
 - [ ] specialized mesh pipeline 解説と整合性チェック
 - [ ] specialized mesh pipeline 公式例のリンクと写経repoのリンク
 - [ ] custom render item 解説と整合性チェック
