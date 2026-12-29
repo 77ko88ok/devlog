@@ -52,10 +52,44 @@
 - [Nintendo Switch 対応crate](https://docs.rs/switchbrew_bevy/latest/switchbrew_bevy/)
 
 ### コンパイル高速化
-- craneliftとbevyのdynamic linkingが併用できないようだ
-- 併用できる方法があるようだが難しそう[Bevy dynamic-linking makes the program crash
-](https://github.com/rust-lang/rustc_codegen_cranelift/issues/1530#issuecomment-2758876329)
+- 最適化をオフにする
+    - 実際の動作確認の際には最適化を上げる 
+- debug table only
+- cranlift
+    - craneliftとbevyのdynamic linkingが併用できないようだ
+    - 併用できる方法があるようだが難しそう[Bevy dynamic-linking makes the program crash](https://github.com/rust-lang/rustc_codegen_cranelift/issues/1530#issuecomment-2758876329)
+    - craneliftとbevy_eguiあるいはbevy_inspector_eguiが共存できない
 
 ### bevy cli
 - bevyのりんたー
 - [bevy cli](https://github.com/TheBevyFlock/bevy_cli)
+- エラーが起こりやすくて使わなくなった
+
+### vscode 便利拡張機能
+- bevy-inspector-egui
+    - 下のVSCode拡張機能を使うと不要になりそう
+    - と思っていたが、実際にそれらを使ってみたら、そうでもなかった
+    - しかし、eguiを入れているとcraneliftがコンパイルできなかったかもしれない
+- bevy-lens
+    - ローカルに保存されているクレートがすべてピックアップされて、見づらかった
+    - 一つのプロジェクトをデバッグするにはべんりかもしれない
+    - フローチャートは便利
+    - 今はいらないかもしれない
+- bevy-inspector
+    - リモートホスト接続が簡便に試せる
+    - EntityがRaw IDなのか、どれを編集すればよいかぱっと見で分かりづらくて使いづらいか？
+    - bevy-inspector-eguiと併用できるので、両方試してもいいかも
+    - しかし、bevy-inspector vscode拡張機能は、bevy appの画面が背後に隠れてしまうので、調整しづらい
+    - エンティティを見つけるのも難しい。見つけても、なぜか編集できなかった
+- bevy-diagnostics-explorer
+    - 入れてセットアップしたが、動作しなかった。3年ほどメンテナンスされていないようなので、断念した。
+    - 概要欄からみる機能は便利そうなので、まねて実装してもよいかもしれない
+    - そもそもbevyにdiagnosticがあるので、それを活用すればよい？
+- bevy scene notation (BSN)拡張機能
+    - まだBSNを使っていないので評価できず 
+- 検討中：アプリウィンドウをvscodeのタブで開く
+    - 別枠で検討
+
+### トレース
+- [Bevy公式トレーシング](https://github.com/bevyengine/bevy/blob/main/docs/profiling.md)
+- [Bevy公式レンダリング診断プラグイン](https://docs.rs/bevy/latest/bevy/render/diagnostic/struct.RenderDiagnosticsPlugin.html)

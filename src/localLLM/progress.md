@@ -1,10 +1,20 @@
 # local LLMを用いた試行錯誤の記録
 
-## LM StudioとOpenCodeの連携
+## サーバー
+### Ollama
+- API呼び出しやすさでOllamaに落ち着いた
+- OpenCodeを使うようになったので、チャットもそちらで管理することにしたら、不便ではなくなった
+
+### LM Studio
+- UIがあってよい。チャットもそのままできる。
+- サーバー立てとAPI呼び出しの再現性が不安定だったので、使用しなくなった
+
+## エージェントアプリと周辺機能
 
 ### OpenCode
 - V1, V2があり、設定ファイルのjsonに互換性がない
 - 2025年の情報はv1が主体で、現在はあまり参考にならない。AIの情報も同等なので、逐次的にドキュメントを参照する必要がある。
+- 基本的にコーディングエージェントなので画像生成はできないが、プラグインや各種MCP・API（OpenAIやGoogleなど）を使うと画像生成できるらしい
 
 ### MCP, Plugins
 - context-mode: コンテクスト長の節約効果はあまり実感できなかった。それよりもサブエージェントに切り替えるほうが確実そう
@@ -16,10 +26,44 @@
 ## models
 ### Gemini API
 - [利用規約](https://aistudio.google.com/docs/terms?hl=ja)
+    - フリープランでは学習に用いられる 
 - [料金表と利用範囲と学習使用範囲](https://aistudio.google.com/docs/pricing?hl=ja)
 
 ### Gemma-4
 - Gemma-4-12b-qat
+    - MTPを用いるとより高速
 - Gemma-4-e4b-qat
-- Gemma-4-e2b-qat
+    - 同じくMTPがある 
+
+### DeepSeek 
+- ZDR
+- 比較的頻繁にフリー提供される
+- 少なくともOpenCodeではテレンメトリが保存されないので、これでよいのでは？
+
+### Nemotron
+- フリーでは学習に用いられる
+- 機密情報を送信しないように
+
+## 他アプリ
+### 2D/3Dモデル・画像生成
+- Blenderには公式MCPがあって、それをOpenCodeで呼び出すことでAIエージェントを使用できる
+- SolidCraftにも公式MCPがあって、それをOpenCodeで呼び出してAIエージェントを使用できる
+- SolidCraftはCADで、Blenderはモデリングソフトウェア。CADで設計し、Blenderでビジュアライズがよいかもしれない。
+- 通常の画像生成モデルはオープンモデルでも商用利用が限定されるライセンスが多いので、その都度確認が必要。
+
+### Sounds
+- [audio-studio-mcp](https://github.com/kanaworksai-hue/audio-studio-mcp/blob/main/README.ja.md)がよさそう
+- [opencode-audio](https://www.opendock.net/ja/plugins/opencode-audio) SUNOらしい
+- できれば楽譜から生成したい
+    - 1のほうが構築工程としては楽で、楽譜に直接書き込んで変更できるのが魅力的。MuseScoreのほうが音質がよさそうなので、悩ましい。1で編集して2で（あるいはMuseScoreだけで）出力するのが良いかもしれない。
+    1. [Ossia](https://github.com/micooz/ossia)
+    2. [MuseScore](https://musescore.org/ja) + [mcp-score](https://github.com/tskovlund/mcp-score)
+
+### ゲーム開発AI
+- AI GAME DEVではOpenCodeにつなぐ方法がまだわからない。
+- UnityやUE, Godotにはそれぞれに対応するツールや拡張機能が用意されているようだが、Bevyにはなさそう。
+- Bevyのアプリ画面もIDE内で表示されるのかと期待したが、表示されなかったので、結局VSCodeにOpenCodeを入れて、LLMをエージェントにしてコーディングするのとほぼ同じ体験だった。
+- でもなぜかわくわくした。プロンプトがゲーム開発用にすでに入力されているかもしれない。最小のプロンプトで実装された。この実装からヒントを得るのもよいかもしれない。
+- AI GAME DEVには、リモートコネクション機能があるのは魅力的。
 - 
+
