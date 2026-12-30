@@ -111,6 +111,8 @@
 - [trace-chrome](https://github.com/bevyengine/bevy/blob/main/docs/profiling.md#chrome-tracing-format) 
     - こちらも手順通りにできて、生成されたjsonをwebページで読み込むだけなので簡便だが、操作が難しく、やはりぱっと見でわかりにくかった
     - リアルタイムではないが、一通り記録できるし、別ツールを立ち上げておかなくてもよいので、Tracyと使い分けができてくるかもしれない
+    - `cargo run --profile=debug --features bevy/trace_chrome`
+    - jsonを[https://ui.perfetto.dev](https://ui.perfetto.dev)にロード
     - craneliftでのコンパイルはやはりエラーになる
 - [FlameGraph](https://github.com/bevyengine/bevy/blob/main/docs/profiling.md#perf-flame-graph)
     - ぱっと見、見やすそうに思ったが、Dtraceがないとか管理者権限がないとかでうまくいかず、断念
