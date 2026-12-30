@@ -6,6 +6,8 @@
     - １つは、Roblox StudioのAIエージェント機能にOpenCodeを加え、Roblox Studioで作業する
     - もう一つは、Roblox StudioのMCPサーバーを立ち上げて、それをOpenCodeで呼び出してOpenCode(VSCode)で作業する
     - おそらく、前者のほうがモデリングを含めて作業しやすそうな印象であり、そちらを試してみる
+        - 前者はないっぽい？海外でbuildモードなるものが実装されているが、日本はまだのようだ
+        - 後者は公式の案内があるので試してみる  
 - 複数のPCで作業を同期する方法も２つ
     - １つは、Roblox Studioそのものの機能で、Roblox CloudあるいはRoblox Teamを使う
     - もう一つは、すべてGitに保存する
