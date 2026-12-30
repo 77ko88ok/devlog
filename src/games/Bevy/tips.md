@@ -106,7 +106,9 @@
 - [Bevy公式レンダリング診断プラグイン](https://docs.rs/bevy/latest/bevy/render/diagnostic/struct.RenderDiagnosticsPlugin.html)
 - [Tracy](https://github.com/bevyengine/bevy/blob/main/docs/profiling.md#tracy-profiler)
     - 手順通りにできたが、プロファイラー用のtrace-profiler.exeを保持しておかなかきゃいけないのが面倒なのと、あまりぱっと見でわかりにくかった
+    - リアルタイムで負荷量とか、どこがボトルネックかを調べるのにはよさそう
     - craneliftでのコンパイルはエラーになる
 - [trace-chrome](https://github.com/bevyengine/bevy/blob/main/docs/profiling.md#chrome-tracing-format) 
     - こちらも手順通りにできて、生成されたjsonをwebページで読み込むだけなので簡便だが、操作が難しく、やはりぱっと見でわかりにくかった
+    - リアルタイムではないが、一通り記録できるし、別ツールを立ち上げておかなくてもよいので、Tracyと使い分けができてくるかもしれない
     - craneliftでのコンパイルはやはりエラーになる
