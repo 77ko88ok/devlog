@@ -109,11 +109,13 @@
     - リアルタイムで負荷量とか、どこがボトルネックかを調べるのにはよさそう
     - craneliftでのコンパイルはエラーになる
 - [trace-chrome](https://github.com/bevyengine/bevy/blob/main/docs/profiling.md#chrome-tracing-format) 
-    - こちらも手順通りにできて、生成されたjsonをwebページで読み込むだけなので簡便だが、操作が難しく、やはりぱっと見でわかりにくかった
+    - こちらも手順通りにできて、生成されたjsonをwebページで読み込むだけなので簡便
+    - 操作が難しく、ぱっと見でわかりにくかったが、wasdで操作することを知って、やってみたら、見やすかった
     - リアルタイムではないが、一通り記録できるし、別ツールを立ち上げておかなくてもよいので、Tracyと使い分けができてくるかもしれない
     - `cargo run --profile=debug --features bevy/trace_chrome`
     - jsonを[https://ui.perfetto.dev](https://ui.perfetto.dev)にロード
-    - craneliftでのコンパイルはやはりエラーになる
+    - craneliftでのコンパイルはやはりエラーになるので、--releaseが必要
+    - ファイルが7Gbとかになるので、.gitignoreにtrace-*.jsonの記載が必要
 - [FlameGraph](https://github.com/bevyengine/bevy/blob/main/docs/profiling.md#perf-flame-graph)
     - ぱっと見、見やすそうに思ったが、Dtraceがないとか管理者権限がないとかでうまくいかず、断念
     - Error: could not find dtrace and could not profile using blondie: NotAnAdmin
