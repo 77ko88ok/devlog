@@ -57,9 +57,14 @@
 - debug table only
 - cranlift
     - craneliftとbevyのdynamic linkingが併用できないようだ
-    - 併用できる方法があるようだが難しそう[Bevy dynamic-linking makes the program crash](https://github.com/rust-lang/rustc_codegen_cranelift/issues/1530#issuecomment-2758876329)
+    - 併用できる方法があるようだが難しそう [Bevy dynamic-linking makes the program crash](https://github.com/rust-lang/rustc_codegen_cranelift/issues/1530#issuecomment-2758876329) ※まだopen issueで、読める限り解決していなさそう
     - craneliftとbevy_eguiあるいはbevy_inspector_eguiが共存できない
-    - 初回は時間かかるが、依存クレートはLLVMでコンパイルし、自分のクレートだけcraneliftにしてみる
+    - 初回は時間かかるが、依存クレートはLLVMでコンパイルし、自分のクレートだけcraneliftにしてみることも考えたが、LLVMだけのほうがすっきりするので、
+- dynamic_linking
+    - bevy_eguiあるいはbevy_inspector_eguiと共存できない
+    - [公式セットアップガイド](https://bevy.org/learn/quick-start/getting-started/setup/)によると、最適化0だと"too many exported symbols"でエラーになるらしい
+- 
+
 
 ### bevy cli
 - bevyのりんたー
