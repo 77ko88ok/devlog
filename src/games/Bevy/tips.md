@@ -104,3 +104,4 @@
 ### トレース
 - [Bevy公式トレーシング](https://github.com/bevyengine/bevy/blob/main/docs/profiling.md)
 - [Bevy公式レンダリング診断プラグイン](https://docs.rs/bevy/latest/bevy/render/diagnostic/struct.RenderDiagnosticsPlugin.html)
+- 上の通りの手順でできたがあまりぱっと見でわかりにくかった
