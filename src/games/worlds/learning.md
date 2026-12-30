@@ -20,9 +20,12 @@
 - 
 
 ## 物理エンジン
-- https://github.com/dimforge/rapier/tree/master/bindings/bevy_rapier
-- https://rapier.rs/docs/user_guides/rust/getting_started
-- https://rapier.rs/docs/user_guides/bevy_plugin/getting_started_bevy/
+- Rapier
+    - https://github.com/dimforge/rapier/tree/master/bindings/bevy_rapier
+    - https://rapier.rs/docs/user_guides/rust/getting_started
+    - https://rapier.rs/docs/user_guides/bevy_plugin/getting_started_bevy/
+- Avian
+    - https://github.com/avianphysics/avian
 
 ## プロシージャ生成
 - https://github.com/bones-ai/rust-procedural-world
