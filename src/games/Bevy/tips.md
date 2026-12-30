@@ -120,3 +120,10 @@
     - ぱっと見、見やすそうに思ったが、Dtraceがないとか管理者権限がないとかでうまくいかず、断念
     - Error: could not find dtrace and could not profile using blondie: NotAnAdmin
     - しかも、CPU上のスタックしか見られないみたいなので、GPUレンダリングも合わせると、上の二つに軍配が上がる
+
+### Call Graph
+- Cargo, RustのCall Graphクレートあるいはvscode拡張機能がいくつかあったが、Bevyのスケジュールまでは追えないようだった
+- [bevy_mod_debugdump](https://crates.io/crates/bevy_mod_debugdump)が公式ツールのようだ
+    - 検討中  
+- [bevy_debug_view](https://github.com/tbillington/bevy_debug_view)が開発されている
+    - 検討中 
