@@ -18,6 +18,7 @@
 - 注意！！Shellコマンドはextarnal_directoryでは制御できず、デフォルトでホームディレクトリから他のディレクトリまでアクセス・読み込み・書き込みできてしまう。
 > shell は、ホストユーザーが持つファイルシステム、プロセス、ネットワークの権限で実行されます。コマンド文字列からディレクトリを推定しますが、すべて検出できるとは限りません。危険なコマンドをすべて検出しようとするパターンではなく、必要なコマンドだけを許可するリストを使ってください。[Opencode|権限](https://opencode.ai/ja/docs/permissions/#directories)
 - というわけで以下のように設定
+- resourceに設定ディルものは、パス、コマンド、URL、クエリ、スキル ID、エージェント ID など
 ```json
     { "action": "external_directory", "resource": "*", "effect": "deny" },
     { "action": "shell", "resource": "*", "effect": "deny" },
