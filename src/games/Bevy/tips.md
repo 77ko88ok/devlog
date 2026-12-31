@@ -124,6 +124,10 @@
 ### Call Graph
 - Cargo, RustのCall Graphクレートあるいはvscode拡張機能がいくつかあったが、Bevyのスケジュールまでは追えないようだった
 - [bevy_mod_debugdump](https://crates.io/crates/bevy_mod_debugdump)が公式ツールのようだ
-    - 検討中  
+    - cliを使ってdotを生成し、graphvizでsvg/png化する
+    - crato.ioやgithub/READMEとは記述が変わっているが、`cargo run -- dump-schedule <schedule> -o <filename>`で出力できる
+    - dotファイルを出力し、`dot -Tsvg <dot filename> > <svg filename>`でsvgに出力できる
+    - render_graphは公開されていないのはbevy 0.20の変更に合わせたものかもしれない
 - [bevy_debug_view](https://github.com/tbillington/bevy_debug_view)が開発されている
-    - 検討中 
+    - Bevy 0.19対応で、0.20ではAPIが変わったのか（調査中）、素のままではエラーになった
+    - 検出できるグラフもECSのスケジュールに限るようなので、レンダリングフローの可視化はできなさそうであった
