@@ -21,13 +21,31 @@
 > デフォルトでは external_directory に対して承認を求めるルールがないため、Location とワークツリーの外でも確認なしで読み取りや編集が行われます。ディレクトリの例のように、external_directory に ask または deny のルールを追加すれば、外部アクセス時に承認を求めるか、外部アクセス自体を拒否できます。後から追加されるグローバルルールとエージェントルールは、これらのデフォルトを上書きします。
 > [Opencode|権限](https://opencode.ai/ja/docs/permissions/#directories)
 - というわけで以下のように設定
-- resourceに設定ディルものは、パス、コマンド、URL、クエリ、スキル ID、エージェント ID など
+- resourceに設定できるものは、パス、コマンド、URL、クエリ、スキル ID、エージェント ID などだが、actionの引数としてのresouceは限られる
+- 例えば、resourceをパスを設定するにはactionにexternal_directoryが必要で、actionがshellならresourceはパスではなくコマンド
+- ちなみに、相談したのは、ZDRを規約としているopencodeのDeepSeek 4.1 Flash 1214で、読み込める状態でも出力せずに注意喚起のみを行って、さらに読み込みできてしまうコマンドとその対策も提案してくれた。とても誠実なAIと感じた。
 ```json
+  "permissions": [
+    // 既定は拒否（先に書く）
     { "action": "external_directory", "resource": "*", "effect": "deny" },
-    { "action": "shell", "resource": "*", "effect": "deny" },
-  
-    // 本当に必要なものだけ（許可したコマンドはホスト権限で動く点に注意）
-    { "action": "shell", "resource": "cargo *", "effect": "allow" },
+    { "action": "shell", "resource": "*", "effect": "deny" },    
+    // opencode.jsonの編集権限を削除
+    { "action": "edit", "resource": "*opencode.json",  "effect": "deny" },
+    { "action": "edit", "resource": "*opencode.jsonc", "effect": "deny" },
+
+    // ツールでアクセスさせたい外部ディレクトリ（後に書く）
+    { "action": "external_directory", "resource": "~/.cargo/*", "effect": "allow" },
+    { "action": "external_directory", "resource": "~/.rustup/*", "effect": "allow" },
+    // 外部ディレクトリの編集権限は削除
+    { "action": "edit", "resource": "~/.cargo/*", "effect": "deny" },
+    { "action": "edit", "resource": "~/.rustup/*", "effect": "deny" },
+
+    // 実行OKのshell
+    { "action": "shell", "resource": "cargo check", "effect": "allow" },
+
+    // websearch
+    { "action": "websearch","resource": "*", "effect": "allow"},
+  ],
 ```
 
 ### MCP, Plugins
