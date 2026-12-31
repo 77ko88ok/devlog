@@ -127,7 +127,10 @@
     - cliを使ってdotを生成し、graphvizでsvg/png化する
     - crato.ioやgithub/READMEとは記述が変わっているが、`cargo run -- dump-schedule <schedule> -o <filename>`で出力できる
     - dotファイルを出力し、`dot -Tsvg <dot filename> > <svg filename>`でsvgに出力できる
-    - render_graphは公開されていないのはbevy 0.20の変更に合わせたものかもしれない
+    - render_graph_dotは実装されているが、公開が取り消されている
+    - render_graphが公開されていないのはbevy 0.20の変更に合わせたものかもしれない
+    - issueがopenで残っていて、未解決のようだ。ヒントは残されているので、自己調整を頑張ってみてもよいかもしれない
 - [bevy_debug_view](https://github.com/tbillington/bevy_debug_view)が開発されている
     - Bevy 0.19対応で、0.20ではAPIが変わったのか（調査中）、素のままではエラーになった
     - 検出できるグラフもECSのスケジュールに限るようなので、レンダリングフローの可視化はできなさそうであった
+- レンダリングは実質gpu処理なので、RenderDocを試してみる
