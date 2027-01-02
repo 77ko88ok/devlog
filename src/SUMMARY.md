@@ -51,4 +51,4 @@
     - [bevy-specialized-mesh-pipeline](experiments/bevy-specialized-mesh-pipeline-practice.md)
     - [公式レンダリング3つの違い](experiments/differenciation.md)
     - [bevy-depth-texture](experiments/bevy-depth-texture-practice.md)
-        - オリジナルアレンジに挑戦 [bevy-gpu-depth-texture](experiments/bevy-gpu-depth-texture-arrange.md)
+        - [オリジナルアレンジに挑戦 bevy-gpu-depth-texture](experiments/bevy-gpu-depth-texture-arrange.md)
