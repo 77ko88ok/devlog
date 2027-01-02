@@ -8,3 +8,4 @@
 - [bevy-specialized-mesh-pipeline-practice](bevy-specialized-mesh-pipeline-practice.md)
 - [rendering公式3つの例の違い](differenciation.md)
 - [bevy-depth-texture-practice](bevy-depth-texture-practice.md)
+    - [bevy-gpu-depth-texture](bevy-gpu-depth-texture-arranged.md)
